@@ -4,10 +4,10 @@ A clean, beginner-friendly full-stack web application for tracking personal inco
 
 ## Live Preview
 
-- **Frontend Preview (Vercel):** https://expense-tracker-frontend-six-chi.vercel.app
+- **Live App (Vercel):** https://expense-tracker-frontend-six-chi.vercel.app
+- **Backend API Health Check (Render):** https://expense-tracker-uitx.onrender.com/api/health
 - **Source Code:** https://github.com/Techie303/expense-tracker
-- **Database:** MongoDB Atlas (`expense-tracker-cluster`, provisioned and ready)
-- **Backend API (Render):** Ready to deploy via [`render.yaml`](./render.yaml) — see [`DEPLOYMENT.md`](./DEPLOYMENT.md) to finish connecting Render and enable live sign-in/sign-up.
+- **Database:** MongoDB Atlas (`expense-tracker-cluster`)
 
 ## Tech Stack
 
